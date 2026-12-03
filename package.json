@@ -1,0 +1,14 @@
+{
+  "name": "suviar",
+  "version": "1.0.0",
+  "description": "SuViar - Site de agência de viagens (Projeto Integrador, Técnico em Informática)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node db.js --reset"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "^4.21.2" }
+}
